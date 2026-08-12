@@ -4,6 +4,8 @@
 
 I work on **data-efficient deep learning**: getting reliable models out of scarce labels, noisy multimodal inputs, and data distributions that shift underneath you. Interests span generative AI and LLMs, multimodal fusion, text mining, anomaly detection and label-efficient learning.
 
+Much of my work is industry-partnered, where the deliverable is a working system rather than a paper — including a bias-detection model commercialised in the US and used by Fortune 500 companies, and a marketing-automation platform adopted by SAP, Oracle and Hungry Jack's.
+
 🌱 Currently working on biomedical relation extraction and multi-omics fusion for whole-cell modelling with MACSYS, the ARC Centre of Excellence for the Mathematical Analysis of Cellular Systems.
 
 💞️ Open to collaboration on AI and machine learning research.
