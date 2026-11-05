@@ -1,6 +1,6 @@
 ## Hi, I'm Bashar 👋
 
-**Md Abul Bashar, PhD** — Postdoctoral Research Fellow (MACSYS), School of Computer Science, Queensland University of Technology. Associate Investigator, QUT Centre for Data Science. Brisbane, Australia.
+**MA Bashar, PhD** — Postdoctoral Research Fellow (MACSYS), School of Computer Science, Queensland University of Technology. Associate Investigator, QUT Centre for Data Science. Brisbane, Australia.
 
 I work on **data-efficient deep learning**: getting reliable models out of scarce labels, noisy multimodal inputs, and data distributions that shift underneath you. Interests span generative AI and LLMs, multimodal fusion, text mining, anomaly detection and label-efficient learning.
 
