@@ -1,6 +1,6 @@
 ## Hi, I'm Bashar 👋
 
-**MA Bashar, PhD** — Postdoctoral Research Fellow (MACSYS), School of Computer Science, Queensland University of Technology. Associate Investigator, QUT Centre for Data Science. Brisbane, Australia.
+**Md Abul Bashar, PhD** — Postdoctoral Research Fellow (MACSYS), School of Computer Science, Queensland University of Technology. Associate Investigator, QUT Centre for Data Science. Brisbane, Australia.
 
 I work on **data-efficient deep learning**: getting reliable models out of scarce labels, noisy multimodal inputs, and data distributions that shift underneath you. Interests span generative AI and LLMs, multimodal fusion, text mining, anomaly detection and label-efficient learning.
 
@@ -18,7 +18,7 @@ Much of my work is industry-partnered, where the deliverable is a working system
 
 | Repository | Related publication |
 |---|---|
-| [TAnoGAN](https://github.com/mdabashar/TAnoGAN) ⭐65 | *TAnoGAN: Time Series Anomaly Detection with Generative Adversarial Networks* — IEEE SSCI 2020 (276 citations) |
+| [TAnoGAN](https://github.com/mdabashar/TAnoGAN) ⭐65 | *TAnoGAN: Time Series Anomaly Detection with Generative Adversarial Networks* — IEEE SSCI 2020 (282 citations) |
 | [QutNocturnal-Hasoc2019](https://github.com/mdabashar/QutNocturnal-Hasoc2019) | *QutNocturnal@HASOC'19: CNN for Hate Speech and Offensive Content Identification in Hindi* — FIRE 2019 · **1st place** in the HASOC'19 shared task |
 | [CNN_for_Misogynistic_Tweet_Detection](https://github.com/mdabashar/CNN_for_Misogynistic_Tweet_Detection) | *Misogynistic Tweet Detection: Modelling CNN with Small Datasets* — AusDM 2018 |
 | [Propensity-to-Pay](https://github.com/mdabashar/Propensity-to-Pay) | *Machine Learning for Predicting Propensity-to-Pay Energy Bills* — Intelligent Systems with Applications 2023 |
